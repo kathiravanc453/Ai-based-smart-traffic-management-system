@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.iml
+
+# OS and log files
+*.log
+.DS_Store
+Thumbs.db
